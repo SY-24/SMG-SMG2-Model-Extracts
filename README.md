@@ -112,6 +112,9 @@ Beach Bowl Galaxy/HeavenlyBeachDock (A through C)
 Beach Bowl Galaxy/HeavenlyBeachWaterBowl  
 ![Image](/SMG/Beach%20Bowl%20Galaxy/HeavenlyBeachWaterBowl.png)
 
+Bubble Breeze Galaxy/TrialBubblePoison  
+![Image](/SMG/Bubble%20Breeze%20Galaxy/TrialBubblePoison.png)
+
 Ghostly Galaxy/TeresaMansionBase  
 ![Image](/SMG/Ghostly%20Galaxy/TeresaMansionBase.png)
 
