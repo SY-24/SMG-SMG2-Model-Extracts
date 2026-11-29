@@ -194,6 +194,9 @@ Boo's Boneyard Galaxy/SkullStep
 Boo's Boneyard Galaxy/TeresaWall  
 ![Image](/SMG/Boo's%20Boneyard%20Galaxy/TeresaWall.png)
 
+Deep Dark Galaxy/GhostShipCavePalmTree (A through E)  
+![Image](/SMG/Deep%20Dark%20Galaxy/GhostShipCavePalmTree.png)
+
 Dreadnought Galaxy/SeesawMoveNutScrew & SeesawMoveNutFix (A through C)  
 ![Image](/SMG/Dreadnought%20Galaxy/SeesawMoveNutScrewFix.png)
 
