@@ -141,6 +141,9 @@ Gusty Garden Galaxy/LatticePlanet & LatticePlanetLow
 Gusty Garden Galaxy/DandelionHillTree  
 ![Image](/SMG/Gusty%20Garden%20Galaxy/DandelionHillTree.png)
 
+Freezeflame Galaxy/IceMountainSlider (A and B)  
+![Image](/SMG/Freezeflame%20Galaxy/IceMountainSlider.png)
+
 Freezeflame Galaxy/IceMountainSeesaw (NoSlipA, SlipA, SlipB, SlipC)  
 > Fixed empty bottom sides.
   
