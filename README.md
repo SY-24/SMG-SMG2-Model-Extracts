@@ -115,6 +115,9 @@ Beach Bowl Galaxy/HeavenlyBeachWaterBowl
 Bubble Breeze Galaxy/TrialBubblePoison (by Alex SMG)  
 ![Image](/SMG/Bubble%20Breeze%20Galaxy/TrialBubblePoison.png)
 
+Bubble Breeze Galaxy/TrialBubbleRock (A through H)  
+![Image](/SMG/Bubble%20Breeze%20Galaxy/TrialBubbleRock.png)
+
 Ghostly Galaxy/TeresaMansionBase  
 ![Image](/SMG/Ghostly%20Galaxy/TeresaMansionBase.png)
 
